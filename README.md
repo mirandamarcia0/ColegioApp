@@ -4,48 +4,48 @@
 
 - **Estudiante:** Marcia Miranda  
 - **Materia:** Desarrollo de Aplicaciones Móviles  
-- **Profesor:** Fabian Suaréz  
+- **Profesor:** Fabian Suaréz
+  
+# ColegioApp
 
----
+Proyecto desarrollado como parte del taller de Desarrollo de Aplicaciones Móviles con Jetpack Compose.
 
-# Descripción del Proyecto
+## Actualización del taller
 
-Este proyecto fue desarrollado como actividad práctica de aprendizaje (Trabajo primera semana).  
+Este repositorio fue actualizado para incluir las correcciones solicitadas en la actividad inicial.  
+Se ajustaron y completaron las seis pantallas requeridas, LA estructura visual, uso de componentes de Jetpack Compose y una presentación más clara de cada ejercicio.
 
----
+## Pantallas implementadas
 
-# Pantallas Desarrolladas
+### Pantalla 1: Explicación básica de Jetpack Compose
+Presenta una introducción sencilla sobre Jetpack Compose y su utilidad para construir interfaces modernas en Android usando Kotlin.
 
-## 1. DemoScreen
+### Pantalla 2: Confirmación de tareas completadas
+Muestra una pantalla de confirmación indicando que las tareas fueron completadas correctamente.
 
-Pantalla básica de composición visual que incluye:
+### Pantalla 3: Uso de Row y Column
+Representa una distribución en cuadrantes para evidenciar el uso de estructuras `Row` y `Column`.
 
-- Encabezado
-- Organización horizontal de elementos
-- Pie de página
-- Uso de colores y espaciados
+### Pantalla 4: Elementos visuales y Scaffold
+Implementa una pantalla con `Scaffold`, barra superior, barra inferior, botones, campo de texto, checkbox, switch y tarjeta informativa.
 
-Conceptos aplicados:
-- Column
-- Row
-- Spacer
-- Background
-- Padding
+### Pantalla 5: Distribución de ítems
+Muestra una distribución básica con encabezado, elementos centrales organizados horizontalmente y pie de página.
 
----
+### Pantalla 6: Perfil
+Presenta una pantalla tipo perfil personalizada con información, estadísticas, intereses y proyecto reciente.
 
-## 2. PerfilScreen
+## Tecnologías utilizadas
 
-Pantalla de perfil inspirada en interfaces modernas de aplicaciones móviles.
+- Kotlin
+- Android Studio
+- Jetpack Compose
+- Material Design 3
+- GitHub
 
-Incluye:
+## Estado
 
-- Imagen de perfil circular
-- Nombre y descripción del usuario
-- Estadísticas
-- Botones de acción
-- Sección de intereses
-- Tarjeta de proyecto reciente
+Actividad corregida y actualizada para nueva revisión.
 
-**Marcia Miranda**  
+#
 Maestría en Gestión, Aplicación y Desarrollo de Software
